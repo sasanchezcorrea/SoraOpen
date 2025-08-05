@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <!-- Simplified version for favicon -->
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <circle cx="16" cy="16" r="15" fill="url(#bgGrad)"/>
+  
+  <!-- Simple camera icon -->
+  <g fill="white">
+    <!-- Camera body -->
+    <rect x="8" y="12" width="12" height="8" rx="1.5" fill="white"/>
+    
+    <!-- Lens -->
+    <circle cx="14" cy="16" r="3" fill="none" stroke="white" stroke-width="1"/>
+    <circle cx="14" cy="16" r="1.5" fill="white"/>
+    
+    <!-- Recording dot -->
+    <circle cx="18" cy="13.5" r="0.8" fill="#ef4444"/>
+    
+    <!-- AI sparkle -->
+    <path d="M24 10 L24.5 9 L25 10 L26 10.5 L25 11 L24.5 12 L24 11 L23 10.5 Z" fill="#fbbf24"/>
+  </g>
+</svg>

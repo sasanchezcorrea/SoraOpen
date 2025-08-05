@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" width="180" height="180">
+  <!-- Background with iOS-style rounded rectangle -->
+  <defs>
+    <linearGradient id="bgGradient180" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="iconGradient180" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f0f4f8;stop-opacity:1" />
+    </linearGradient>
+    <filter id="shadow180">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+  
+  <!-- iOS-style rounded rectangle background -->
+  <rect x="4" y="4" width="172" height="172" rx="38" ry="38" fill="url(#bgGradient180)" stroke="#4c51bf" stroke-width="2" filter="url(#shadow180)"/>
+  
+  <!-- Video camera icon optimized for iOS -->
+  <g fill="url(#iconGradient180)">
+    <!-- Camera body -->
+    <rect x="39" y="62" width="66" height="44" rx="7" fill="url(#iconGradient180)" stroke="#4c51bf" stroke-width="2.5"/>
+    
+    <!-- Lens -->
+    <circle cx="72" cy="84" r="16" fill="none" stroke="url(#iconGradient180)" stroke-width="3"/>
+    <circle cx="72" cy="84" r="11" fill="none" stroke="url(#iconGradient180)" stroke-width="1.5"/>
+    <circle cx="72" cy="84" r="7" fill="url(#iconGradient180)"/>
+    
+    <!-- Lens details -->
+    <circle cx="72" cy="84" r="3.5" fill="#4c51bf" opacity="0.7"/>
+    <circle cx="72" cy="84" r="1.5" fill="#ffffff"/>
+    
+    <!-- Recording indicator -->
+    <circle cx="93" cy="71" r="3.5" fill="#ef4444"/>
+    <circle cx="93" cy="71" r="1.5" fill="#ffffff" opacity="0.8"/>
+    
+    <!-- Viewfinder -->
+    <rect x="105" y="73" width="22" height="16" rx="2.5" fill="none" stroke="url(#iconGradient180)" stroke-width="2.5"/>
+    <line x1="110" y1="81" x2="122" y2="81" stroke="url(#iconGradient180)" stroke-width="1.5"/>
+    <line x1="116" y1="76" x2="116" y2="86" stroke="url(#iconGradient180)" stroke-width="1"/>
+    
+    <!-- Camera details -->
+    <rect x="44" y="67" width="11" height="5" rx="1.5" fill="url(#iconGradient180)" opacity="0.6"/>
+    <rect x="83" y="67" width="7" height="3.5" rx="1" fill="#4c51bf" opacity="0.5"/>
+  </g>
+  
+  <!-- AI sparkles -->
+  <g opacity="0.9">
+    <path d="M57 50 L60 44 L63 50 L69 53 L63 56 L60 62 L57 56 L51 53 Z" fill="#fbbf24"/>
+    <path d="M117 56 L120 50 L123 56 L129 59 L123 62 L120 68 L117 62 L111 59 Z" fill="#fbbf24"/>
+    <path d="M129 112 L132 106 L135 112 L141 115 L135 118 L132 124 L129 118 L123 115 Z" fill="#fbbf24"/>
+    <path d="M33 102 L36 96 L39 102 L45 105 L39 108 L36 114 L33 108 L27 105 Z" fill="#fbbf24" opacity="0.7"/>
+  </g>
+  
+  <!-- Subtle lighting effects -->
+  <rect x="6" y="6" width="168" height="168" rx="36" ry="36" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.2"/>
+  <rect x="8" y="8" width="164" height="164" rx="34" ry="34" fill="none" stroke="#1a202c" stroke-width="0.5" opacity="0.1"/>
+</svg>

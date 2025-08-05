@@ -1,0 +1,139 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /* Light mode base styles */
+  body {
+    @apply antialiased transition-colors duration-500;
+    font-family: 'JetBrains Mono', monospace;
+  }
+  
+  /* Dark mode base styles */
+  .dark body {
+    @apply bg-gray-900 text-white;
+  }
+  
+  .light body {
+    @apply bg-gray-50 text-gray-900;
+  }
+}
+
+@layer components {
+  /* Tokyo Midnight Theme Components */
+  .btn-primary {
+    @apply font-semibold py-3 px-6 rounded-lg transition-all duration-300 disabled:opacity-50 disabled:cursor-not-allowed shadow-lg;
+  }
+  
+  .btn-secondary {
+    @apply font-semibold py-2 px-4 rounded-lg transition-all duration-300 border;
+  }
+  
+  .card {
+    @apply rounded-xl shadow-lg border p-6 backdrop-blur-sm transition-all duration-300;
+  }
+  
+  .input-field {
+    @apply w-full px-4 py-3 border rounded-lg focus:ring-2 focus:border-transparent transition-all duration-300 backdrop-blur-sm;
+  }
+  
+  .textarea-field {
+    @apply w-full px-4 py-3 border rounded-lg focus:ring-2 focus:border-transparent transition-all duration-300 resize-none backdrop-blur-sm;
+  }
+  
+  /* Dark mode input styles */
+  .dark .input-field {
+    @apply bg-slate-800/50 border-slate-600 text-white placeholder-slate-400 focus:ring-cyan-500/50;
+  }
+  
+  .dark .textarea-field {
+    @apply bg-slate-800/50 border-slate-600 text-white placeholder-slate-400 focus:ring-cyan-500/50;
+  }
+  
+  /* Light mode input styles */
+  .light .input-field {
+    @apply bg-white/80 border-slate-300 text-slate-900 placeholder-slate-500 focus:ring-blue-500/50;
+  }
+  
+  .light .textarea-field {
+    @apply bg-white/80 border-slate-300 text-slate-900 placeholder-slate-500 focus:ring-blue-500/50;
+  }
+}
+
+/* Tokyo Midnight Animations */
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes pulse-glow {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+}
+
+.loading-spinner {
+  animation: spin 1s linear infinite;
+}
+
+.pulse-glow {
+  animation: pulse-glow 2s ease-in-out infinite;
+}
+
+.float-animation {
+  animation: float 3s ease-in-out infinite;
+}
+
+/* Tokyo Midnight Gradient Text */
+.gradient-text {
+  background: linear-gradient(135deg, #06b6d4 0%, #3b82f6 50%, #8b5cf6 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.gradient-text-warm {
+  background: linear-gradient(135deg, #f59e0b 0%, #ef4444 50%, #ec4899 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Fade in animation */
+.animate-fade-in {
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Tokyo Midnight Scrollbar */
+.dark ::-webkit-scrollbar {
+  width: 8px;
+}
+
+.dark ::-webkit-scrollbar-track {
+  @apply bg-slate-800;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  @apply bg-slate-600 rounded-full;
+}
+
+.dark ::-webkit-scrollbar-thumb:hover {
+  @apply bg-slate-500;
+}
+
+.glass-effect {
+  backdrop-filter: blur(16px);
+  background: rgba(255, 255, 255, 0.8);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}

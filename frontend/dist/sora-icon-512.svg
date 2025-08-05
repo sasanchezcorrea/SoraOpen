@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- Background circle with gradient -->
+  <defs>
+    <linearGradient id="bgGradient512" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#6366f1;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="iconGradient512" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f8fafc;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="lensGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#e2e8f0;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#cbd5e1;stop-opacity:1" />
+    </linearGradient>
+    <filter id="shadow512">
+      <feDropShadow dx="4" dy="8" stdDeviation="12" flood-color="#000000" flood-opacity="0.3"/>
+    </filter>
+    <filter id="innerShadow">
+      <feOffset dx="0" dy="2"/>
+      <feGaussianBlur stdDeviation="3" result="offset-blur"/>
+      <feFlood flood-color="#000000" flood-opacity="0.2"/>
+      <feComposite in2="offset-blur" operator="in"/>
+    </filter>
+  </defs>
+  
+  <!-- Background circle with shadow -->
+  <circle cx="256" cy="256" r="240" fill="url(#bgGradient512)" stroke="#4c51bf" stroke-width="8" filter="url(#shadow512)"/>
+  
+  <!-- Video camera icon -->
+  <g fill="url(#iconGradient512)">
+    <!-- Camera body main -->
+    <rect x="112" y="176" width="192" height="128" rx="20" fill="url(#iconGradient512)" stroke="#4c51bf" stroke-width="6"/>
+    
+    <!-- Camera body details -->
+    <rect x="120" y="184" width="32" height="16" rx="4" fill="url(#lensGradient)" opacity="0.8"/>
+    <rect x="240" y="184" width="24" height="12" rx="3" fill="#4c51bf" opacity="0.6"/>
+    <rect x="272" y="184" width="24" height="12" rx="3" fill="#4c51bf" opacity="0.4"/>
+    
+    <!-- Main lens assembly -->
+    <circle cx="208" cy="240" r="48" fill="url(#lensGradient)" stroke="#4c51bf" stroke-width="4"/>
+    <circle cx="208" cy="240" r="40" fill="none" stroke="url(#iconGradient512)" stroke-width="3"/>
+    <circle cx="208" cy="240" r="32" fill="none" stroke="url(#iconGradient512)" stroke-width="2"/>
+    <circle cx="208" cy="240" r="24" fill="url(#iconGradient512)"/>
+    
+    <!-- Lens center -->
+    <circle cx="208" cy="240" r="16" fill="#1e293b" opacity="0.8"/>
+    <circle cx="208" cy="240" r="8" fill="#0f172a"/>
+    <circle cx="212" cy="236" r="3" fill="#ffffff" opacity="0.6"/>
+    
+    <!-- Recording indicator -->
+    <circle cx="272" cy="200" r="12" fill="#ef4444"/>
+    <circle cx="272" cy="200" r="8" fill="#dc2626"/>
+    <circle cx="272" cy="200" r="4" fill="#ffffff" opacity="0.9"/>
+    
+    <!-- Viewfinder -->
+    <rect x="304" y="208" width="64" height="48" rx="8" fill="none" stroke="url(#iconGradient512)" stroke-width="6"/>
+    <line x1="320" y1="232" x2="352" y2="232" stroke="url(#iconGradient512)" stroke-width="4"/>
+    <line x1="336" y1="216" x2="336" y2="248" stroke="url(#iconGradient512)" stroke-width="2"/>
+    <circle cx="320" cy="216" r="2" fill="#22c55e"/>
+    <circle cx="352" cy="216" r="2" fill="#22c55e"/>
+    
+    <!-- Additional camera details -->
+    <rect x="128" y="192" width="16" height="8" rx="2" fill="url(#iconGradient512)" opacity="0.7"/>
+    <rect x="160" y="288" width="32" height="8" rx="2" fill="#4c51bf" opacity="0.5"/>
+  </g>
+  
+  <!-- AI sparkles with enhanced detail -->
+  <g opacity="0.95">
+    <path d="M160 144 L168 128 L176 144 L192 152 L176 160 L168 176 L160 160 L144 152 Z" fill="#fbbf24" stroke="#f59e0b" stroke-width="2"/>
+    <path d="M336 160 L344 144 L352 160 L368 168 L352 176 L344 192 L336 176 L320 168 Z" fill="#fbbf24" stroke="#f59e0b" stroke-width="2"/>
+    <path d="M368 320 L376 304 L384 320 L400 328 L384 336 L376 352 L368 336 L352 328 Z" fill="#fbbf24" stroke="#f59e0b" stroke-width="2"/>
+    <path d="M96 288 L104 272 L112 288 L128 296 L112 304 L104 320 L96 304 L80 296 Z" fill="#fbbf24" stroke="#f59e0b" stroke-width="2" opacity="0.8"/>
+    
+    <!-- Smaller accent sparkles -->
+    <path d="M384 128 L388 120 L392 128 L400 132 L392 136 L388 144 L384 136 L376 132 Z" fill="#60a5fa" opacity="0.8"/>
+    <path d="M112 352 L116 344 L120 352 L128 356 L120 360 L116 368 L112 360 L104 356 Z" fill="#60a5fa" opacity="0.8"/>
+  </g>
+  
+  <!-- Subtle lighting effects -->
+  <circle cx="256" cy="256" r="232" fill="none" stroke="#ffffff" stroke-width="2" opacity="0.3"/>
+  <circle cx="256" cy="256" r="224" fill="none" stroke="#1a202c" stroke-width="1" opacity="0.15"/>
+  
+  <!-- Brand text (for high-res use) -->
+  <text x="256" y="400" font-family="Arial, sans-serif" font-size="24" font-weight="bold" text-anchor="middle" fill="#ffffff" opacity="0.9">SORA STUDIO</text>
+</svg>

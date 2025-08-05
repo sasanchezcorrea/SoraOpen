@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- Background circle with gradient -->
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="iconGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f0f4f8;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background circle -->
+  <circle cx="32" cy="32" r="30" fill="url(#bgGradient)" stroke="#4c51bf" stroke-width="2"/>
+  
+  <!-- Video camera icon -->
+  <g fill="url(#iconGradient)">
+    <!-- Camera body -->
+    <rect x="14" y="22" width="24" height="16" rx="3" fill="url(#iconGradient)" stroke="#4c51bf" stroke-width="1"/>
+    
+    <!-- Lens -->
+    <circle cx="26" cy="30" r="6" fill="none" stroke="url(#iconGradient)" stroke-width="2"/>
+    <circle cx="26" cy="30" r="3" fill="url(#iconGradient)"/>
+    
+    <!-- Lens details -->
+    <circle cx="26" cy="30" r="1.5" fill="#4c51bf" opacity="0.7"/>
+    
+    <!-- Recording indicator -->
+    <circle cx="34" cy="25" r="1.5" fill="#ef4444"/>
+    
+    <!-- Viewfinder -->
+    <rect x="38" y="26" width="8" height="6" rx="1" fill="none" stroke="url(#iconGradient)" stroke-width="1.5"/>
+    <line x1="40" y1="29" x2="44" y2="29" stroke="url(#iconGradient)" stroke-width="1"/>
+    
+    <!-- AI sparkles -->
+    <g opacity="0.8">
+      <path d="M20 18 L21 16 L22 18 L24 19 L22 20 L21 22 L20 20 L18 19 Z" fill="#fbbf24"/>
+      <path d="M42 20 L43 18 L44 20 L46 21 L44 22 L43 24 L42 22 L40 21 Z" fill="#fbbf24"/>
+      <path d="M46 40 L47 38 L48 40 L50 41 L48 42 L47 44 L46 42 L44 41 Z" fill="#fbbf24"/>
+    </g>
+  </g>
+  
+  <!-- Subtle shadow effect -->
+  <circle cx="32" cy="32" r="28" fill="none" stroke="#1a202c" stroke-width="0.5" opacity="0.1"/>
+</svg>
